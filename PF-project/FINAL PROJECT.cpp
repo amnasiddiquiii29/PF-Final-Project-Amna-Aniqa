@@ -110,14 +110,15 @@ void selectActivities(double& cost, int travellers, int destination,
 {
 	int d = destination - 1;      //  so it doesnt start from zero like the array
 	cost = 0;
-
+//this loop resets the selected activity
 	for (int j = 0; j < totalactivities; j++)
+		{
 		selected[j] = false;     
+		}
 	cout << "Activity prices" << endl;
+	//this loop shows the activity menu
 	for (int j = 0; j < totalactivities; j++)
 		cout << j + 1 << ". " << activityNames[j] << " (" << activityCost[d][j] << ")" << endl;
-	cout << "0. Done" << endl;
-
 	int choice = -1;
 	while (choice != 0)
 	{
