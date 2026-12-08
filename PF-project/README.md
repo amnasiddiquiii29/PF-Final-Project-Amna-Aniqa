@@ -3,6 +3,7 @@ Travel Planner – PF Final Project
 Team members: Amna Siddiqui,Aneeqa Abid
 
 A C++ console-based application developed as a Programming Fundamentals final project.
+File named final project pt2.cpp is the functions component whereas the other one is the third component including the arrays
 
 Features
 
