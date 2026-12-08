@@ -1,4 +1,4 @@
-
+//this is the third component including arrays
 
 #include <iostream>
 #include <string>
