@@ -1,4 +1,4 @@
-
+// this is the second component (functions only)
 
 
 #include <iostream>
